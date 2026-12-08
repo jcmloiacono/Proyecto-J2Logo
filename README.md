@@ -1,27 +1,53 @@
-# Proyecto-J2Logo
+# Python Keyword Practice
 
-1. El programa solo tiene 3 opciones para introducir al usuario
+[English](#english) | [Italiano](#italiano)
 
-2. Si se Genera una lista mayor de 20 los ejecutara de 20 en 20 presionando cualquier tecla para continuar
+## English
 
-3. Si hay menos de 20 simplemente imprimira la lista completa
+A historical Python command-line exercise for practicing keyword storage and experimenting with search-result parsing. The project includes an interactive menu, a sample text file and a script that makes a request to Google Search.
 
-4. "No se si entendi bien el ejercicio" no se si la palabra clave debia ser una palabra especifica en comun fue lo unico 
-que no estoy seguro si lo realice correctamente
-  4.1. - no estoy muy claro que hace la opcion 1, no se si solo debe cargar los datos a la variable keywords porque con la opcion 2 se hace el mismo proceso
+### Features explored
 
-5. Realice modificaciones en el archivo ya que no habia realizado el cierre del programa
+- Append a keyword or phrase to `keywords.txt`.
+- Read words from the file and display repeated words.
+- Attempt to find a domain in the HTML returned for a search query.
 
-****************************** MODIFICACIONES REALIZADAS PARA EL SEGUNDO EJERCICIO ***************************
+### Run locally
 
-1. Moridicacion y organizacion del menu de opciones
+Requires Python 3 and the `requests`, `beautifulsoup4` and `lxml` packages. From the repository directory:
 
-2. Correccion de errores si el usuario introdice alguna palabra o letra en las opciones
+```bash
+python -m pip install requests beautifulsoup4 lxml
+python ejer01.py
+```
 
-3. correccion de la funcion "cargar_keywords", ahora el usuario agrega a el archivo txt la palabra que desee
+The script reads and modifies `keywords.txt` in the current working directory. Use a copy to preserve the example data.
 
-4. Creacion de funcion "mostrar_keywords" para mostrar las palabras claves
+### Current limitations
 
-5. creacion de la tercera opcion y funcion "comprueba_keywords"
+This is a learning exercise, not a reliable SEO ranking tool. The Google search parser depends on an old HTML class and a single response; it may find no results or be blocked. A `+100` output does not establish an actual ranking. Listing splits phrases into individual words and returns only duplicates; the pagination logic also has errors. The search feature requires an internet connection and has not been verified for current Google responses.
 
-6. detalles esteticos
+## Italiano
+
+Un esercizio storico Python da riga di comando per fare pratica con la memorizzazione di parole chiave e l'analisi dei risultati di ricerca. Il progetto comprende un menu interattivo, un file di esempio e uno script che invia una richiesta a Google Search.
+
+### Funzionalità esplorate
+
+- Aggiunta di una parola chiave o frase a `keywords.txt`.
+- Lettura del file e visualizzazione delle parole ripetute.
+- Tentativo di individuare un dominio nell'HTML restituito per una ricerca.
+
+### Esecuzione locale
+
+Sono necessari Python 3 e i pacchetti `requests`, `beautifulsoup4` e `lxml`. Dalla cartella del repository:
+
+```bash
+python -m pip install requests beautifulsoup4 lxml
+python ejer01.py
+```
+
+Lo script legge e modifica `keywords.txt` nella directory corrente. Usane una copia per conservare i dati di esempio.
+
+### Limiti attuali
+
+È un esercizio di apprendimento, non uno strumento affidabile per il posizionamento SEO. L'analisi di Google dipende da una vecchia classe HTML e da una sola risposta: potrebbe non trovare risultati o essere bloccata. Un risultato `+100` non conferma la posizione reale. L'elenco separa le frasi in singole parole e mostra solo i duplicati; anche la paginazione contiene errori. La ricerca richiede una connessione internet e non è stata verificata con le risposte attuali di Google.
